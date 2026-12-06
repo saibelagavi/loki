@@ -40,6 +40,6 @@
   "author": "Sainath Belagavi",
   "description": "LOKI - Local Only Key Inventory: an encrypted, offline .env inventory for Windows",
   "overrides": {
-    "minimatch": "^11.0.8"
+    "minimatch": "^11.0.10"
   }
 }
